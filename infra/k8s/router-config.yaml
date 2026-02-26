@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: router-config
+data:
+  CANARY_PERCENT: "10"
+  MODEL_V1_URL: "http://model-api-v1:8001/predict"
+  MODEL_V2_URL: "http://model-api-v2:8002/predict"
